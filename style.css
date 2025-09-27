@@ -1,0 +1,189 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family: "Algerian";
+}
+
+#nivpar img {
+    width: 80px;
+     margin-left: 100px; 
+     margin-top: 5px;
+     border-radius: 50px;
+}
+#nivpar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    list-style-type: none;
+
+}
+a{
+    text-decoration: none;
+}
+#nivpar ul{
+    display: flex;
+    margin-right: 100px;
+}
+#nivpar ul li a {
+padding: 15px 20px;
+color: #4596e6;
+}
+#nivpar ul li a:hover{
+    border-bottom:2px solid #ffffff;
+}
+header{
+    height: 100vh;
+    background: url("img/prog\ \(1\).jpg") center center/cover no-repeat ;
+    position: relative;
+}
+header .content{
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 75%;
+}
+header .content h1{
+    font-size: 40px;
+    color: #c5abab;
+}
+header .content p{
+margin: 20px 0 40px;
+    color: #c5abab;
+
+}
+.btn{
+    color: #fffcfc;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 15px 30px;
+}
+.btn:hover{
+color: #3865ec;
+background-color: aliceblue;
+}
+.primry{
+    color:#326fff;
+}
+header::before{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgb(0,0,0,0.6);
+}
+header *{
+    z-index: 10;
+}
+.aa{ 
+    text-align:center;
+     margin-bottom:20px;
+    }
+.container {
+     display: inline-flex;
+      height: 100%;
+    width: 100%;
+      max-height: 400px;
+      padding: 2%;
+    }
+    .product {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .product:hover {
+      transform: scale(1.03);
+    }
+    .product img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 15px;
+    }
+    .product-info h2 {
+      font-size: 20px;
+      margin: 10px 0;
+      color: #333;
+    }
+    .price {
+      font-size: 18px;
+      color: #326fff;
+      font-weight: bold;
+    }
+    .view {
+     border: 1px solid white; 
+     background-color: #326fff; 
+     border-radius: 40%; 
+     padding: 10px;
+     }
+     .view:hover 
+     {
+      background-color: #000000;
+      color: #dbff0c;
+     }
+    .details {
+      font-size: 14px;
+      color: #326fff;
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+
+#contact {
+  padding: 5rem 0;
+  background: #326fff;
+}
+ #contact .contenr {
+  max-width: 900px;
+ }
+#contact .contact-contint {
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+margin: 0 100px;
+}
+#contact .contact-contint .contact-info {
+width: 50%;
+
+}
+#contact .contact-contint .contact-info div {
+margin: 20px 0;
+line-height: 1.7;
+}
+#contact .contact-contint .contact-info h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+#contact .contact-contint .contact-info a {
+ background-color: #333;
+color: #d43131;
+padding: 12px;
+border-radius: 50%;
+font-size: 20px;
+}
+#contact .contact-contint .contact-info a:hover {
+  background: #d43131;
+  color: #000;
+}
+form {
+  width: 50%;
+}
+form input .textarea {
+  display: block;
+  width: 100%;
+}
+@media (max-width){
+  
+}
+    
+     
